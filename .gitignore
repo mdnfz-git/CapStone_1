@@ -1,0 +1,15 @@
+(
+echo .ipynb_checkpoints/
+echo anaconda_projects/
+echo catboost_info/
+echo DataCoSupplyChainDataset.csv
+echo *.sql
+echo !shipping_schema.sql
+echo !nafeez_cap_st_1.sql
+echo *.pkl
+echo *.joblib
+echo .env
+echo __pycache__/
+echo .vscode/
+) > .gitignore
+```[cite: 2, 3, 4, 6]
